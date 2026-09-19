@@ -15,11 +15,6 @@
 #include "AnimatedSprite.h"
 #include "SDL3/SDL.h"
 
-// Skip over SDL logs completely
-void SDL_Log(...)
-{
-}
-
 const float DELTA_TIME = 0.016f;
 
 TEST_CASE("Animation tests")
